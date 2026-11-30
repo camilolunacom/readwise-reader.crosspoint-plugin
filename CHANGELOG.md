@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Accept Readwise access tokens longer than 128 characters. Some Readwise tokens are 200 characters long, and the settings card rejected them with "That does not look like a Readwise access token."
+
 ## 0.1.0
 
 - First release.
